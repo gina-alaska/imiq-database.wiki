@@ -1,5 +1,5 @@
 ## Description 
-This table contains information on sites where data was collected. 
+This table contains information on sites where data was collected. Required fields are sitecode, spatialcharacteristics, sourced, and latlongdatumid.
 
 ### notes
 
