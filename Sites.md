@@ -13,11 +13,11 @@ This table contains information on sites where data was collected.
 | sourceid | integer | ID to find source in [[source]] table| NOT NULL |
 | verticaldatum | character varying(255) | vertical datum from the [[verticaldatumcv]] table | |
 | localprojectionid | integer | | |
-| posaccuracy_m | double precision | | |
-| state character | varying(255) | | |
-| county character | varying(255) | | |
-| comments | text | | |
-| latlongdatumid | integer | |  NOT NULL |
-| geolocation | text | | |
-| locationdescription | text | | |
-| updated_at | timestamp without time zone | | |
+| posaccuracy_m | double precision | Accuracy of position in meters | |
+| state | character varying(255) | state or territory where site is located| |
+| county | character varying(255) | County or country where site is located | |
+| comments | text | comments on site | |
+| latlongdatumid | integer | All datums should be in WGS84 which has an id of 3|  NOT NULL |
+| geolocation | text | geolocation of site | |
+| locationdescription | text | description of location | |
+| updated_at | timestamp without time zone | time the current record was last updated | |
