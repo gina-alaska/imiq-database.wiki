@@ -2,7 +2,7 @@
 This table contains information on instrumentation used to collect data.
 
 ### notes
-* unknown may be used if not supplied
+* unknown (deviceid 1) may be used in [[datastreams]] if no device is known
 
 ## Table Info 
 |  column name  | data type | description | other requirements | 
