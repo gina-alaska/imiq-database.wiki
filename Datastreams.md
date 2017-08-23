@@ -20,5 +20,5 @@ Datasteams contain references to all metadata needed to describe as set data in 
 | rangemax | numeric(8, 2) | Maximum threshold value for a sensor | |
 | annualtiming | character varying(255) | Annual timing of data collection.  | |
 | downloaddate | date | date data was acquired from source | |
-| bdate | character varying(10) | date of earliest data value | Set by running UPDATE_Datastreams_addDates.sql script |
-| edate | character varying(10) | date of last data value | Set by running UPDATE_Datastreams_addDates.sql script, COLLATE pg_catalog."default"|
+| bdate | character varying(10) | date of earliest data value | Set by running https://github.com/gina-alaska/imiq-database/blob/master/python_utilities/sql/UPDATE_Datastreams_addDates.sql |
+| edate | character varying(10) | date of last data value | Set by running https://github.com/gina-alaska/imiq-database/blob/master/python_utilities/sql/UPDATE_Datastreams_addDates.sql |
