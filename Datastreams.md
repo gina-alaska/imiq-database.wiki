@@ -8,17 +8,17 @@ Datasteams contain references to all metadata needed to describe as set data in 
 |  column name  | data type | description | other requirements | 
 | ------------- | --------- | ----------- | ------------------ |
 | datastreamid | integer | primary key for table, auto incremented  | NOT NULL |
-| datastreamname | character varying(255) | Name of datastream | COLLATE pg_catalog."default", NOT NULL |
+| datastreamname | character varying(255) | Name of datastream |  NOT NULL |
 | siteid | integer | ID to a site the [[sites]] table | NOT NULL |
 | variableid | integer | ID to variable in [[variables]] table | NOT NULL |
-| fieldname | character varying(50) | | COLLATE pg_catalog."default" |
+| fieldname | character varying(50) | Field name of incoming datastream.  | COLLATE pg_catalog."default" |
 | deviceid | integer | ID to the device used to gather data in [[devices]] table | NOT NULL |
 | methodid | integer | ID to description of method used to gather data in the [[methods]] table | NOT NULL |
-| comments | text | a comment may be provided| COLLATE pg_catalog."default" |
-| qualitycontrollevelid | integer | | |
-| rangemin | numeric(8, 2) | | |
-| rangemax | numeric(8, 2) | | |
-| annualtiming | character varying(255) | | COLLATE pg_catalog."default" |
+| comments | text | a comment may be provided| |
+| qualitycontrollevelid | integer | Integer identifier that references a record in the QualityControlLevels table | |
+| rangemin | numeric(8, 2) | Minimum threshold value for a sensor | |
+| rangemax | numeric(8, 2) | Maximum threshold value for a sensor | |
+| annualtiming | character varying(255) | Annual timing of data collection.  | |
 | downloaddate | date | date data was acquired from source | |
-| bdate | character varying(10) | date of earliest data value | Set by running FIND THE NAME script, COLLATE pg_catalog."default"|
-| edate | character varying(10) | date of last data value | Set by running FIND THE NAME script, COLLATE pg_catalog."default"|
+| bdate | character varying(10) | date of earliest data value | Set by running UPDATE_Datastreams_addDates.sql script |
+| edate | character varying(10) | date of last data value | Set by running UPDATE_Datastreams_addDates.sql script, COLLATE pg_catalog."default"|
