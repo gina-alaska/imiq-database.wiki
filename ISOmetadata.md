@@ -1,5 +1,5 @@
 ## Description 
-This table documents the Metadata used for a particular project(source)
+This table documents the Metadata used for a particular project to partially comply with ISO 19115
 
 ### notes
 
@@ -7,8 +7,8 @@ This table documents the Metadata used for a particular project(source)
 |  column name  | data type | description | other requirements | 
 | ------------- | --------- | ----------- | ------------------ |
 | metadataid | integer | primary key for table, auto incremented  | NOT NULL |
-| topiccategory | character varying(255) | | NOT NULL | 
-| title | character varying(255) | | NOT NULL | 
-| abstract | text | | NOT NULL |
-| profileversion | character varying(255) | | NOT NULL |
-| metadatalink | character varying(500) | | |
+| topiccategory | character varying(255) | A value from the [[topiccategorycv]] table| NOT NULL | 
+| title | character varying(255) | Title of project | NOT NULL | 
+| abstract | text | text of project abstract | NOT NULL |
+| profileversion | character varying(255) | Profile version of metadata "ISO...."| NOT NULL |
+| metadatalink | character varying(500) | web link to metadata source | |
