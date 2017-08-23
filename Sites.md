@@ -12,7 +12,7 @@ This table contains information on sites where data was collected. Required fiel
 | spatialcharacteristics | character varying(50) | Indicates whether site is a point, polygon, linestring | NOT NULL | 
 | sourceid | integer | ID to find source in [[source]] table| NOT NULL |
 | verticaldatum | character varying(255) | vertical datum from the [[verticaldatumcv]] table | |
-| localprojectionid | integer | | |
+| localprojectionid | integer | integer identifier that references a record in the SpatialReferences table. | |
 | posaccuracy_m | double precision | Accuracy of position in meters | |
 | state | character varying(255) | state or territory where site is located| |
 | county | character varying(255) | County or country where site is located | |
