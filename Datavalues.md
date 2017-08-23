@@ -9,13 +9,13 @@ This table holds the raw data values as uploaded to imiq. Each data value in the
 | ------------- | --------- | ----------- | ------------------ |
 | valueid | integer | primary key for table, auto incremented | NOT NULL |
 | datavalue | double precision | data value as provided by source, or NULL if value is categorical | |
-| valueaccuracy | double precision | | |
+| valueaccuracy | double precision | Measurement accuracy of the data value. | |
 | localdatetime | timestamp without time zone | date and time for data value | NOT NULL |
 | utcoffset | double precision | Timezone offset. I.E. -9 for AKST | NOT NULL | 
 | qualifierid | integer | ID to lookup qualifier value in qualifiers table | |
-| derivedfromid |integer | | |
-| datastreamid |integer | ID for Datastream describing data | NOT NULL | |
-| censorcode | character varying(50) |   | COLLATE pg_catalog."default" |
+| derivedfromid |integer | nteger identifier that references a record in the DerivedFrom table | |
+| datastreamid |integer | ID for Datastream describing data | NOT NULL | 
+| censorcode | character varying(50) | Indication of censoring from the CensorCodeCV controlled vocabulary. | |
 | offsettypeid | integer | ID to look up offset type in offsettypes table | |
 | offsetvalue | double precision | value of offset | |
 | categoryid | integer | ID to look up category in categories table if data is categorical | |
