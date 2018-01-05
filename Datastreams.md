@@ -2,7 +2,7 @@
 Datasteams contain references to all metadata needed to describe as set data in the [[datavalues|Datavalues]] table. Required values are datastreamname, siteid, variableid, deviceid, and methodid. 
 
 ### notes  
-* bdate, and edate ,may be set/ updated after data is added to the datavalues table by using the BLA VLA BAL script.
+* bdate, and edate ,may be set/ updated after data is added to the datavalues table by using the UPDATE_Datastreams_addDates.sql script.
 
 ## Table Info 
 |  column name  | data type | description | other requirements | 
