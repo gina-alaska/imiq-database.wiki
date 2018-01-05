@@ -12,7 +12,7 @@ A new source has data for Imiq. The new source has 6 sites with 2 variables (air
 
 ## Adding a new source
 
-Adding a new source means updating the ISOMetadata table and Sources Table. 
+Adding a new source means updating the [[ISOMetadata]] table and [[Sources]] Table. 
 
 First add the ISOMetadata, a metadataid will be automatically created by the insert statement. 
 
