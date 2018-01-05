@@ -37,3 +37,18 @@ VALUES ('EXAMPLE SOURCE', 'An example source', <role>, 'dataexample.com', 'Bill 
 ## Add the sites.
 
 With the source add you can add the sites.
+
+First get the sourceid. 
+
+```
+SELECT sourceid FROM tables.sites WHERE organization='EXAMPLE SOURCE';
+```
+
+Then add the sites. The site ids will be auto generated. 
+
+```
+INSERT INTO tables.sites (sitecode, sitename, spatialcharacteristics, sourceid, ...
+```
+
+
+
