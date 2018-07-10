@@ -11,3 +11,4 @@
 ## Sources to auto ingest 
 * GHCH
 * ISH
+* NWIS
