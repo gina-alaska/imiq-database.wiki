@@ -1,8 +1,28 @@
-On the imiq database server imiqdb, a crontab is running under the postgres user.
+**On the imiq database server imiqdb, the crontab is running under the root user:**
 
-``# Chef Name: globals-db-backup-task``
+`# Chef Name: disk-usage`
 
-``MAILTO="alert@gina.alaska.edu"``
+`MAILTO="alert@gina.alaska.edu"`
+
+`12 7 * * * /usr/local/bin/disk-usage.sh`
+
+`# Chef Name: inode-usage`
+
+`MAILTO="alert@gina.alaska.edu"`
+
+`13 7 * * * /usr/local/bin/inode-usage.sh`
+
+`# Chef Name: update-data-task`
+
+`MAILTO="alert@gina.alaska.edu"`
+
+`30 0 1 * * /usr/local/bin/update-data-task.sh`
+
+**The crontab running under the postgres user:**
+
+`# Chef Name: globals-db-backup-task`
+
+`MAILTO="alert@gina.alaska.edu"`
 
 ``1 8 * * 0 pg_dumpall --globals-only -f /mnt/gvolimiqdb_backup/globals-auto-backup-$(date '+\%Y\%m\%d').sql && gzip /mnt/gvolimiqdb_backup/globals-auto-backup-$(date '+\%Y\%m\%d').sql``
 
