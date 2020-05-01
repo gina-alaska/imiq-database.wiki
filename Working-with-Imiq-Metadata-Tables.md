@@ -1,4 +1,3 @@
-# Working with Imiq Metadata Tables
 Recall that Imiq metadata can be broken into the following categories:
 * Dataset
 * Site
