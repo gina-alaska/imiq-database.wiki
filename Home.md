@@ -1,6 +1,7 @@
-Welcome to the imiq-database wiki!
+The Imiq database is used to store the data that is displayed in the Imiq Data Portal. Currently, the Imiq database contains over 1 billion data points.
 
-Here is Documentation on the table structure of the database, as well as other useful information 
+This documentation is designed to provide:
+* an introduction to key elements of the Imiq database
+* map the process from working with the Imiq database, and ending with how it is used to populate the Imiq Data Portal
 
-
-Start here : [Review Metadata](new-dataset_review-metadata)
+Let's get started by looking at the section [Review Metadata](new-dataset_review-metadata)!
