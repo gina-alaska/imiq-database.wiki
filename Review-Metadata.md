@@ -1,4 +1,3 @@
-# Review Metadata
 ## A careful check of metadata will reduce the likelyhood of duplicate sites, and broken time series
 When adding a new dataset to Imiq, take the time to review the metadata.<br><br> If you have a dataset that is coming from an existing source, but a different project name, take the time to check:
 * the site location
