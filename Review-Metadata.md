@@ -9,5 +9,5 @@ When a project ends, a new project may add an existing site to their network. At
 ![Review Metadata](./images/diagram1.png)
 
 
-[Next >](new-dataset_metadata-checklist)
+[Next >](Metadata-checklist)
 
