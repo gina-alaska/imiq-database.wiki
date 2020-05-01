@@ -44,4 +44,4 @@ WHERE
 ```
 Before updating a record, it is good practice to do a select statement to make sure you are updating the expected record. <br><br>Once you have verified that the sourceid is correct, perform the update with the same WHERE clause that was used in the select statement.
 
-<div style="text-align: left"> [< Previous](new-dataset_isometadata)</div>
+[< Previous](new-dataset_isometadata)
