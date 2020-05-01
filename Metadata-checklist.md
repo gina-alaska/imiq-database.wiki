@@ -1,4 +1,3 @@
-# Metadata checklist
 Imiq is a historical collection of data that is used to create summary products. A careful review of metadata is a necessary part of the Imiq QA/QC process, since we are using datasets that are we are not the owners of.<br><br>
 Metadata information can be broken into the following categories:<br>
 * Dataset
