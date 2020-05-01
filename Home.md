@@ -4,4 +4,4 @@ This documentation is designed to provide:
 * an introduction to key elements of the Imiq database
 * map the process from working with the Imiq database, and ending with how it is used to populate the Imiq Data Portal
 
-Let's get started by looking at the section [Review Metadata](new-dataset_review-metadata)!
+Let's get started by looking at the section [Review Metadata](Review-Metadata)!
