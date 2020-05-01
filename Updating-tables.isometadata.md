@@ -1,4 +1,3 @@
-# Updating tables.isometadata
 This table contains the project information for a dataset, as well as a topic category that identifies what kind of data is contained.
 
 ### tables.isometadata 
