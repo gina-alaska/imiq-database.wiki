@@ -1,4 +1,3 @@
-# Updating tables.sources
 The tables.sources table contains metadata that applies to all of the sites
 for a single source.
 
