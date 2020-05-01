@@ -14,8 +14,8 @@ The following Imiq tables contain metadata that relate to an entire dataset.
 ## Table Definitions
 It is important to know the structure of each of the tables before attempting any updates. <br><br>All columns with NOT NULL are required values when updating or adding records to the table, while the others are optional. 
 
-[< Previous](new-dataset_metadata-checklist) | 
-[Next >](new-dataset_isometadata)
+[< Previous](Metadata-checklist) | 
+[Next >](Updating-tables.isometadata)
 
 
 
