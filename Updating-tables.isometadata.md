@@ -43,5 +43,5 @@ WHERE
 ```
 Before updating a record, it is good practice to do a select statement to make sure you are updating the expected record. <br><br>Once you have verified that the metadataid is correct, perform the update with the same WHERE clause that was used in the select statement.
 
-[< Previous](new-dataset_working-with-imiq-metadata-tables) | 
-[Next >](new-dataset_sources)
+[< Previous](Working-with-Imiq-Metadata-Tables) | 
+[Next >](Updating-tables.sources)
