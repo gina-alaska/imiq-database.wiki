@@ -39,7 +39,7 @@ Sensors can collect data for multiple parameters at the same height, or collect 
 
 
 
-[< Previous](new-dataset_review-metadata)
+[< Previous](new-dataset_review-metadata) | 
 [Next >](new-dataset_working-with-imiq-metadata-tables)
 
 
