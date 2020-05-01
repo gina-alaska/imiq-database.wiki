@@ -1,0 +1,5 @@
+graph TD
+	A[Dataset] -->|Review Metadata| C{Dataset Exists in Imiq?}
+	C --> |Yes<br>no metadata updates needed|D[No changes]
+	C -->|Yes<br> metadata updates needed| E[Update metadata in tables]
+	C -->|No| F[Add metadata in tables]

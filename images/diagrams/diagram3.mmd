@@ -1,0 +1,8 @@
+graph TD
+	A[Working with: <br>tables.sources] -->B{New Datset?}
+    B --> |Yes| C[Insert record in <br>tables.isometadata]
+	B -->|No| D[Review record in tables.isometadata] -->E{Needs Updating?}
+	E -->|Yes| G[Update record intables.isometadata]
+    G-->H{Is a New Source?}-->|No|I[Review record in<br> tables.sources]
+    H-->|Yes|J[Insert record in<br>tables.sources]
+    I-->|Update|K[Existing record in<br>tables.sources]
