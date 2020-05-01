@@ -38,7 +38,7 @@ Sensors can collect data for multiple parameters at the same height, or collect 
 
 
 
-[< Previous](Metadata-checklist) | 
+[< Previous](Review-Metadata) | 
 [Next >](Working-with-Imiq-Metadata-Tables)
 
 
